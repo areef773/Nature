@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+}
+
+/* HEADER */
+.header {
+  background: white;
+  padding: 15px;
+  border-bottom: 1px solid #ddd;
+  text-align: center;
+}
+
+.header input {
+  width: 50%;
+  padding: 10px;
+  border-radius: 25px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+/* LAYOUT */
+.container {
+  display: flex;
+  padding: 20px;
+}
+
+/* LEFT */
+.left {
+  width: 65%;
+}
+
+/* RIGHT */
+.right {
+  width: 30%;
+  margin-left: 20px;
+}
+
+/* MAIN CARD */
+.main-card {
+  display: flex;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.main-card img {
+  width: 200px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 15px;
+}
+
+/* RESULT BOX */
+.result {
+  background: white;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+}
+
+.result h3 {
+  color: #1a0dab;
+  margin: 0;
+}
+
+.result p {
+  color: #555;
+}
+
+/* SIDEBAR */
+.side-card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.side-card ul {
+  padding-left: 20px;
+}
